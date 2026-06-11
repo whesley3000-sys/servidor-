@@ -1,0 +1,2 @@
+# servidor-
+bora jogar mine 
